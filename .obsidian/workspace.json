@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "c1691bb072f6c042",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f28df76f4b988f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "77edcdd1279e8ad7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сортировки/Теорема.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Теорема"
+            }
+          },
+          {
+            "id": "0b07b7bdc32e970f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Деревья/Сбалансированные деревья/AVL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AVL"
+            }
+          },
+          {
+            "id": "d67b4621c03252fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Поиск подстроки в строке/Ахо Карасик.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ахо Карасик"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b46b5fb8b7db79e",
+    "type": "split",
+    "children": [
+      {
+        "id": "4571cb872d54fe08",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d8127a9567b171c6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8223a7dcb444c1cc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4873b3429c482556",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e7d8fc697c71e069",
+    "type": "split",
+    "children": [
+      {
+        "id": "a653b1ea62d4eb54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75ecc744161fdf73",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Деревья/Декартово дерево.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Декартово дерево"
+            }
+          },
+          {
+            "id": "d47c6beabd51a8f5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Деревья/Декартово дерево.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Декартово дерево"
+            }
+          },
+          {
+            "id": "dc1710b56336ca23",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "168b2622f998d4bd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Деревья/Декартово дерево.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Декартово дерево"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "d67b4621c03252fa",
+  "lastOpenFiles": [
+    "Деревья/trie/Patricia trie.md",
+    "Суффиксные деревья/Неявное суффиксное дерево.md",
+    "Суффиксные деревья/Суффиксное дерево.md",
+    "Суффиксные деревья/Алгоритм Укконена.md",
+    "Images/Pasted image 20250624175129.png",
+    "Images/Pasted image 20250624152819.png",
+    "Images/Pasted image 20250624060755.png",
+    "Images/Pasted image 20250624060711.png",
+    "Images/Pasted image 20250624054007.png",
+    "Images/Pasted image 20250625002841.png",
+    "Images/Pasted image 20250624215934.png",
+    "Images/Pasted image 20250627145941.png",
+    "Images/Pasted image 20250627041548.png",
+    "Images/Pasted image 20250626210112.png",
+    "Деревья/Красно черное.md",
+    "Поиск подстроки в строке/Наивный алгоритм.md",
+    "Поиск подстроки в строке/Апостолико-Джанкарло.md",
+    "Поиск подстроки в строке/Бойер Мур.md",
+    "Поиск подстроки в строке/Ахо Карасик.md",
+    "Поиск подстроки в строке/Z функция.md",
+    "Поиск подстроки в строке/KMP.md",
+    "Деревья/Декартово дерево.md",
+    "Деревья/Бинарное дерево поиска.md",
+    "Деревья/Бинарное дерево.md",
+    "Деревья/trie.md",
+    "Красно черное.md",
+    "Деревья/Сильно ветвящиеся деревья/B дерево.md",
+    "Деревья/Сбалансированные деревья/AVL.md",
+    "Сортировки/Теорема.md",
+    "Сортировки/Общее.md",
+    "Сортировки/Асимптотичесике оценки.md",
+    "Сортировки/Сортировки за линейное/Поразрядная (Radix).md",
+    "Сортировки/Сортировки за линейное/Подсчетом.md",
+    "Сортировки/Сортировки за линейное/Карманная (Bucket sort).md",
+    "Суффиксные деревья",
+    "Поиск подстроки в строке",
+    "Деревья/trie",
+    "Деревья/Сильно ветвящиеся деревья",
+    "Untitled.md",
+    "Images",
+    "Деревья/Сбалансированные деревья",
+    "Деревья",
+    "Сортировки/Сортировки за линейное",
+    "Сортировки"
+  ]
+}
